@@ -2,7 +2,7 @@ Welcome to the ModernUI wiki!
 
 [ModernUI for Asm Design Document](ModernUI-for-Asm-Design-Document)
 
-[ModernUI x64 Framework Library](ModernUI)
+[ModernUI x64 Framework Library](ModernUI-Library)
 
 # ModernUI x64 Controls
 
