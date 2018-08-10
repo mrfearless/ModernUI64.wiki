@@ -1,105 +1,123 @@
-# ModernUI_TrayMenu Control
-
 ## TrayMenu Functions
 
-### MUITrayMenuRegister 
+**MUITrayMenuRegister**
+
 *Description*: Registers the main ModernUI_TrayMenu class. Use '**ModernUI_TrayMenu**' as class in RadASM custom class control.
 
 *Parameters*: None
 
-### MUITrayMenuCreate 
-*Description*: Creates a new ModernUI_TrayMenu control. Returns in `eax` the handle of the control if successfully created.
+**MUITrayMenuCreate**
+
+*Description*: Creates a new ModernUI_TrayMenu control. Returns in `rax` the handle of the control if successfully created.
 
 *Parameters*:  `hWndParent`, `hTrayMenuIcon`, `lpszTooltip`, `qwMenuType`, `qwMenu`, `qwOptions`, `hWndExtra`
 
-### MUITrayMenuSetProperty
+**MUITrayMenuSetProperty**
+
 *Description*: Sets a specified property of the ModernUI_TrayMenu control with a value.
 
 *Parameters*: `hModernUI_TrayMenu`, `qwProperty`, `qwPropertyValue`
 
-### MUITrayMenuGetProperty
+**MUITrayMenuGetProperty**
+
 *Description*: Retrieves the value of a specified ModernUI_TrayMenu control property.
 
 *Parameters*: `hModernUI_TrayMenu`, `qwProperty`
 
-### MUITrayMenuAssignMenu
+**MUITrayMenuAssignMenu**
+
 *Description*: Assigns a previously created menu handle to the ModernUI_TrayMenu control.
 
 *Parameters*: `hModernUI_TrayMenu,` `qwMenuType`, `qwMenu`
 
-### MUITrayMenuSetTrayIcon
+**MUITrayMenuSetTrayIcon**
+
 *Description*: Sets the icon for the ModernUI_TrayMenu control. This icon shows in the notification system tray.
 
 *Parameters*: `hModernUI_TrayMenu`, `hTrayIcon`
 
-### MUITrayMenuSetTooltipText
+**MUITrayMenuSetTooltipText**
+
 *Description*: Sets the tooltip text for the TrayMenu icon in the notification system tray.
 
 *Parameters*: `hModernUI_TrayMenu`, `lpszTooltip`
 
-### MUITrayMenuEnableMenuItem
+**MUITrayMenuEnableMenuItem**
+
 *Description*: Enables a menu item.
 
 *Parameters*: `hModernUI_TrayMenu`, `MenuItemID`
 
-### MUITrayMenuDisableMenuItem
+**MUITrayMenuDisableMenuItem**
+
 *Description*: Disabled a menu item.
 
 *Parameters*: `hModernUI_TrayMenu`, `MenuItemID`
 
-### MUITrayMenuChangeMenuItemState
+**MUITrayMenuChangeMenuItemState**
+
 *Description*: Changes menu item state.
 
 *Parameters*: `hModernUI_TrayMenu`, `MenuItemID`, `MenuItemState`
 
-### MUITrayMenuSetMenuItemText
+**MUITrayMenuSetMenuItemText**
+
 *Description*: Sets/changes the text for the menu item.
 
 *Parameters*: `hModernUI_TrayMenu`, `MenuItemID`, `lpszMenuItemText`
 
-### MUITrayMenuHideTrayIcon
+**MUITrayMenuHideTrayIcon**
+
 *Description*: Hide tray icon.
 
 *Parameters*: `hModernUI_TrayMenu`
 
-### MUITrayMenuShowTrayIcon
+**MUITrayMenuShowTrayIcon**
+
 *Description*: Show tray icon.
 
 *Parameters*: `hModernUI_TrayMenu`
 
-### MUITrayMenuShowNotification
+**MUITrayMenuShowNotification**
+
 *Description*: Show a notification tip over the tray icon with a message.
 
 *Parameters*: `hModernUI_TrayMenu`, `lpszNotificationMessage`, `lpszNotificationTitle`, `qwTimeout`, `qwStyle`
 
-### MUITrayMenuSetTrayIconText
+**MUITrayMenuSetTrayIconText**
+
 *Description*: Creates a transparent icon with text. Useful for percentages, degrees or other text information.
 
 *Parameters*: `hModernUI_TrayIcon`, `lpszText`, `lpszFont`, `qwTextColorRGB`
 
 *Tray Icon Functions (standalone - no menu):*
 
-### MUITrayIconCreate
+**MUITrayIconCreate**
+
 *Description*: Create a standalone tray icon without a menu.
 
-*Parameters*: `hWndParent`, `dwTrayIconResID`, `hTrayIcon`, `lpszTooltip` - Returns in rax hModernUI_TrayIcon
+*Parameters*: `hWndParent`, `qwTrayIconResID`, `hTrayIcon`, `lpszTooltip` - Returns in rax hModernUI_TrayIcon
 
-### MUITrayIconDestroy
+**MUITrayIconDestroy**
+
 *Description*: Destroys a standalone tray icon
 
 *Parameters*: `hModernUI_TrayIcon`
 
-### MUITrayIconSetTrayIcon
+**MUITrayIconSetTrayIcon**
+
 *Description*: Sets/changes the standalone tray icon.
 
 *Parameters*: `hModernUI_TrayIcon`, `hTrayIcon`
 
-### MUITrayIconSetTooltipText
+**MUITrayIconSetTooltipText**
+
 *Description*: Sets/changes the tooltip text of a standalone tray icon.
 
 *Parameters*: `hModernUI_TrayIcon`, `lpszTooltip`
 
-### MUITrayIconShowNotification
+**MUITrayIconShowNotification**
+
 *Description*: Notification with a message to show over the standalone tray icon.
 
 *Parameters*: `hModernUI_TrayIcon`, `lpszNotificationMessage`, `lpszNotificationTitle`, `qwTimeout`, `qwStyle`
