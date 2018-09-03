@@ -6,16 +6,17 @@ The ModernUI Library consists of two files:
 * `ModernUI.inc`
 * `ModernUI.asm`
 
-Building with Microsoft MASM (`ML.EXE`):
+Building with Microsoft UASM (`UASM64.EXE`):
 ```
-ML.EXE /c /coff /Cp /nologo /I"X:\MASM32\Include" ModernUI.asm
+UASM64.EXE /c -win64 -Zp8 /win64 /D_WIN64 /Cp /nologo /I"X:\UASM\Include" ModernUI.asm
 ```
-*X: is the drive letter where your MASM32 SDK includes files are located, replace with the appropriate drive letter for your installation, or modify the path for your installed location.*
+*X: is the drive letter where your UASM SDK includes files are located, replace with the appropriate drive letter for your installation, or modify the path for your installed location.*
 
 Linking with Microsoft Library Manager (`LIB.EXE`):
 ```
-LIB *.obj /out:ModernUI.lib
+LIB /LIBPATH:"X:\UASM\lib\x64" *.obj /out:ModernUI.lib
 ```
+*X: is the drive letter where your UASM SDK 64bit library files are located, replace with the appropriate drive letter for your installation, or modify the path for your installed location.*
 
 
 ## ModernUI Controls
@@ -25,23 +26,31 @@ Each ModernUI Control consists of two files:
 * `ModernUI_Control.inc`
 * `ModernUI_Control.asm`
 
-Building with Microsoft MASM (`ML.EXE`):
+Building with Microsoft UASM (`UASM64.EXE`):
 ```
-ML.EXE /c /coff /Cp /nologo /I"X:\MASM32\Include" ModernUI_Control.asm
+UASM64.EXE /c -win64 -Zp8 /win64 /D_WIN64 /Cp /nologo /I"X:\MASM32\Include" ModernUI_Control.asm
 ```
-*X: is the drive letter where your MASM32 SDK includes files are located, replace with the appropriate drive letter for your installation, or modify the path for your installed location.*
+*X: is the drive letter where your UASM64 SDK includes files are located, replace with the appropriate drive letter for your installation, or modify the path for your installed location.*
 
 Linking with Microsoft Library Manager (`LIB.EXE`):
 ```
-LIB *.obj /out:ModernUI_Control.lib
+LIB /LIBPATH:"X:\UASM\lib\x64" *.obj /out:ModernUI_Control.lib
 ```
+*X: is the drive letter where your UASM SDK 64bit library files are located, replace with the appropriate drive letter for your installation, or modify the path for your installed location.*
+
 ## Debug Builds
 
-To build the ModernUI Library and/or a ModernUI Control with debug information, supply the additional flag options `/Zi /Zd` on the command line for MASM (`ML.EXE`) like so:
+To build the ModernUI Library and/or a ModernUI Control with debug information, supply the additional flag options `/Zi /Zd` on the command line for UASM64 (`UASM64.EXE`) like so:
 ```
-ML.EXE /c /coff /Cp /Zi /Zd /nologo /I"X:\MASM32\Include" ModernUI.asm
+UASM64.EXE /c -win64 -Zp8 /win64 /D_WIN64 /Cp /nologo /Zi /Zd /I"X:\UASM\Include" ModernUI.asm
 ```
 ```
-ML.EXE /c /coff /Cp /Zi /Zd /nologo /I"X:\MASM32\Include" ModernUI_Control.asm
+UASM64.EXE /c -win64 -Zp8 /win64 /D_WIN64 /Cp /nologo /Zi /Zd  /I"X:\UASM\Include" ModernUI_Control.asm
 ```
-*X: is the drive letter where your MASM32 SDK includes files are located, replace with the appropriate drive letter for your installation, or modify the path for your installed location.*
+*X: is the drive letter where your UASM SDK includes files are located, replace with the appropriate drive letter for your installation, or modify the path for your installed location.*
+
+Linking with Microsoft Library Manager (`LIB.EXE`):
+```
+LIB /LIBPATH:"X:\UASM\lib\x64" *.obj /out:ModernUI_Control.lib
+```
+*X: is the drive letter where your UASM SDK 64bit library files are located, replace with the appropriate drive letter for your installation, or modify the path for your installed location.*

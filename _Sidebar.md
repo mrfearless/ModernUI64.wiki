@@ -1,6 +1,7 @@
 ##### Documents
 * [ModernUI Design](ModernUI-for-Asm-Design-Document)
 * [Installation & Setup](Installation-&-Setup)
+* [RadASM Building](RadASM-Building)
 * [Manually Building](Manually-Building)
 * [RadASM Design Time Controls](RadASM-Design-Time-Controls)
 * [RadASM Autocomplete Files](RadASM-Autocomplete-Files)
