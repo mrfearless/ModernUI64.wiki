@@ -129,35 +129,35 @@ The TrayMenu control supports a number of style flags (defined in the .inc inclu
 **Tray Menu Type:** 
 Used with the`qwMenuType` parameter of the `TrayMenuCreate` and `TrayMenuAssignMenu` functions
 
-- `MUITMT_MENUDEFER` - Specifies that the `qwMenu` parameter of  is `TrayMenuCreate` and `TrayMenuAssignMenu` functions is ignored. Typically used to defer the attachment of a menu till later after the control has been created.
-- `MUITMT_POPUPMENU` - Specifies that the `qwMenu` parameter is a handle to a menu created with a call to CreatePopupMenu.
-- `MUITMT_MENUITEMS` - Specifies that the `qwMenu` parameter  is a pointer to a list of `MUITMITEM` structures used to build a menu from. Thel macros: MUITRAYMENU, MUITRAYMENU_ITEM and MUITRAYMENU_END are provided for ease of creating a menu using this `MUITMITEM` structure.
-- `MUITMT_NOMENUEVER` - Specifies that no menu is ever added to the icon at any point.
+* `MUITMT_MENUDEFER` - Specifies that the `qwMenu` parameter of  is `TrayMenuCreate` and `TrayMenuAssignMenu` functions is ignored. Typically used to defer the attachment of a menu till later after the control has been created.
+* `MUITMT_POPUPMENU` - Specifies that the `qwMenu` parameter is a handle to a menu created with a call to CreatePopupMenu.
+* `MUITMT_MENUITEMS` - Specifies that the `qwMenu` parameter  is a pointer to a list of `MUITMITEM` structures used to build a menu from. Thel macros: MUITRAYMENU, MUITRAYMENU_ITEM and MUITRAYMENU_END are provided for ease of creating a menu using this `MUITMITEM` structure.
+* `MUITMT_NOMENUEVER` - Specifies that no menu is ever added to the icon at any point.
 
 **Tray Menu Style:**
 Used with the `qwStyle` parameter  of the `TrayMenuCreate` function
 
-- `MUITMS_DEFAULT` - Default style
-- `MUITMS_MINONCLOSE` - Minimizes parent window when close clicked
-- `MUITMS_HIDEIFMIN` - Hide parent window when minimized
-- `MUITMS_HWNDEXTRA` - Use the `hWndExtra` parameter of the `TrayMenuCreate` function or the `@TrayMenuExtraWndHandle` property for the handle to use as the window to process for hiding/showing, instead of the default parent window to the TrayMenu control..
+* `MUITMS_DEFAULT` - Default style
+* `MUITMS_MINONCLOSE` - Minimizes parent window when close clicked
+* `MUITMS_HIDEIFMIN` - Hide parent window when minimized
+* `MUITMS_HWNDEXTRA` - Use the `hWndExtra` parameter of the `TrayMenuCreate` function or the `@TrayMenuExtraWndHandle` property for the handle to use as the window to process for hiding/showing, instead of the default parent window to the TrayMenu control..
 
 **Tray Menu Notification Icon:**
-Used with the `qwStyle` of  the `MUITrayIconShowNotification' function
+Used with the `qwStyle` of  the `MUITrayIconShowNotification` function
 
-- `MUITMNI_NONE` - No icon.
-- `MUITMNI_INFO` - An information icon.
-- `MUITMNI_WARNING` - A warning icon.
-- `MUITMNI_ERROR` - An error icon.
+* `MUITMNI_NONE` - No icon.
+* `MUITMNI_INFO` - An information icon.
+* `MUITMNI_WARNING` - A warning icon.
+* `MUITMNI_ERROR` - An error icon.
 
 ## TrayMenu Properties
 
-- `@TrayMenuIcon` - hIcon to display in tray
-- `@TrayMenuTooltipText` - lpszText to display over icon in tray
-- `@TrayMenuVisible` - bool visible = TRUE/FALSE
-- `@TrayMenuType` - Tray Menu Type: `MUITMT_MENUDEFER`, `MUITMT_POPUPMENU`, `MUITMT_MENUITEMS`, or `MUITMT_NOMENUEVER`
-- `@TrayMenuHandleMenu` - hMenu
-- `@TrayMenuExtraWndHandle` - hWnd extra window handle to use for restoring a main window that isnt parent to current child window that TrayMenu is based on.
+* `@TrayMenuIcon` - hIcon to display in tray
+* `@TrayMenuTooltipText` - lpszText to display over icon in tray
+* `@TrayMenuVisible` - bool visible = TRUE/FALSE
+* `@TrayMenuType` - Tray Menu Type: `MUITMT_MENUDEFER`, `MUITMT_POPUPMENU`, `MUITMT_MENUITEMS`, or `MUITMT_NOMENUEVER`
+* `@TrayMenuHandleMenu` - hMenu
+* `@TrayMenuExtraWndHandle` - hWnd extra window handle to use for restoring a main window that isnt parent to current child window that TrayMenu is based on.
 
 ## TrayMenu Macros
 
